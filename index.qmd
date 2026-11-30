@@ -2,7 +2,7 @@
 anchor-sections: false
 listing:
   contents: "news/*.qmd"
-  max-items: 4
+  max-items: 5
   type: table
   fields: [date, timeroom, title]
   image-height: 200px
