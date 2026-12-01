@@ -857,7 +857,7 @@
     "href": "Undergraduate/advising-resources.html#useful-advising-links",
     "title": "Advising Resources",
     "section": "Useful Advising Links",
-    "text": "Useful Advising Links\nEssential online resources for academic planning, degree tracking, and program exploration.\n\nCUNYfirst\nCUNY’s student information system for course registration, grades, financial aid, and academic records.\n\n\nNavigate\nSchedule appointments with advisors, access academic planning tools, and connect with campus resources.\n\n\nDegreeWorks\nTrack your degree progress, see which requirements you’ve completed, and plan remaining courses for graduation.\n\n\nMajor Exploration Toolbox\nExplore different majors, career paths, and find resources to help you choose the right program for your goals.\n\n\nMath Department Programs\nBrowse all mathematics programs, degrees, and minors offered by the Department of Mathematics.\n\n\nCS-MTH Double Major\nRequirements and information for students pursuing a double major in Computer Science and Mathematics.\n\n\nFaculty Resources for Advising\nResources and information for faculty members who provide academic advising to students.",
+    "text": "Useful Advising Links\nEssential online resources for academic planning, degree tracking, and program exploration.\n\nCUNYfirst CUNY’s student information system for course registration, grades, financial aid, and academic records.\nNavigate Schedule appointments with advisors, access academic planning tools, and connect with campus resources.\nDegreeWorks Track your degree progress, see which requirements you’ve completed, and plan remaining courses for graduation.\nMajor Exploration Toolbox Explore different majors, career paths, and find resources to help you choose the right program for your goals.\nMath Department Programs Browse all mathematics programs, degrees, and minors offered by the Department of Mathematics.\nCS-MTH Double Major Requirements and information for students pursuing a double major in Computer Science and Mathematics.\nFaculty Resources for Advising Resources and information for faculty members who provide academic advising to students.",
     "crumbs": [
       "Undergraduate",
       "Advising Resources"
@@ -873,6 +873,30 @@
       "Undergraduate",
       "Simons Undergraduate Lecture Series",
       "Mathematics of Juggling"
+    ]
+  },
+  {
+    "objectID": "Undergraduate/simons-undergraduate-lecture-series/segerman.html",
+    "href": "Undergraduate/simons-undergraduate-lecture-series/segerman.html",
+    "title": "Artistic Mathematics: Truth and Beauty",
+    "section": "",
+    "text": "Mathematicians get up to all sorts. Geometers and Topologists in particular occupy a world of inconceivable shapes, concepts and dimensions. But how do you visualise such ideas?. Sure, there’s computer graphics, but what about over here, in the real world?\nIn this lecture Henry Segerman will show just how it can be done with a dazzling array of 3D prints, virtual reality and even spherical video. Most of all, he displays the intrinsic beauty of mathematics.",
+    "crumbs": [
+      "Undergraduate",
+      "Simons Undergraduate Lecture Series",
+      "Artistic Mathematics: Truth and Beauty"
+    ]
+  },
+  {
+    "objectID": "Undergraduate/simons-undergraduate-lecture-series/segerman.html#this-same-lecture-at-the-university-of-oxford",
+    "href": "Undergraduate/simons-undergraduate-lecture-series/segerman.html#this-same-lecture-at-the-university-of-oxford",
+    "title": "Artistic Mathematics: Truth and Beauty",
+    "section": "This same lecture at The University of Oxford:",
+    "text": "This same lecture at The University of Oxford:",
+    "crumbs": [
+      "Undergraduate",
+      "Simons Undergraduate Lecture Series",
+      "Artistic Mathematics: Truth and Beauty"
     ]
   },
   {
@@ -909,6 +933,30 @@
       "Undergraduate",
       "Simons Undergraduate Lecture Series",
       "The tasty low resolution problem space of knitting and mathematics"
+    ]
+  },
+  {
+    "objectID": "Undergraduate/simons-undergraduate-lecture-series/morgan.html",
+    "href": "Undergraduate/simons-undergraduate-lecture-series/morgan.html",
+    "title": "Soap Bubbles and Mathematics",
+    "section": "",
+    "text": "Enter the whimsical world of bubbles and learn how deep mathematical truths are hidden within their shimmering surfaces. Join mathematician Frank Morgan for an evening of demonstrations, prizes, and hands-on creation of bubbles in surprising shapes.\nMath Encounters is a public presentation series celebrating the spectacular world of mathematics and presented by the Simons Foundation and the Museum of Mathematics.",
+    "crumbs": [
+      "Undergraduate",
+      "Simons Undergraduate Lecture Series",
+      "Soap Bubbles and Mathematics"
+    ]
+  },
+  {
+    "objectID": "Undergraduate/simons-undergraduate-lecture-series/morgan.html#the-same-lecture-at-the-national-museum-of-mathematics",
+    "href": "Undergraduate/simons-undergraduate-lecture-series/morgan.html#the-same-lecture-at-the-national-museum-of-mathematics",
+    "title": "Soap Bubbles and Mathematics",
+    "section": "The same lecture at The National Museum of Mathematics",
+    "text": "The same lecture at The National Museum of Mathematics",
+    "crumbs": [
+      "Undergraduate",
+      "Simons Undergraduate Lecture Series",
+      "Soap Bubbles and Mathematics"
     ]
   },
   {
