@@ -67,6 +67,7 @@ format:
     grid:
       body-width: 1200px
     toc: false
+    axe: true
     # css: "https://cdn.jsdelivr.net/gh/ryersondmp/sa11y@4.0.5/dist/css/sa11y.min.css"
     # include-in-header:
     # - text: |
