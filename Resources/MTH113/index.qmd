@@ -18,4 +18,4 @@ StatCrunch computer lab projects:
 ----
 
 * [MTH113](./MTH113.pdf)
-* [StudentInstructionsGeneral](./StudentInstructionsGeneral.pdf)
+* [StudentInstructionsGeneral](./StudentInstructionsGeneral.qmd)
