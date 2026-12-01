@@ -20,13 +20,13 @@ listing:
 <!-- Title and Banner -->
 
 :::: {.banner}
-![](/images/banners/hintoncubes-1.jpg){width=600 fig-alt="Banner image: Hinton's 'Views of the Tesseract'"}
+![](/images/banners/hintoncubes-1.jpg){width=600 fig-alt=""}
 ::::
 
 # The Department of Mathematics {#main-title}
 
 :::: {.banner}
-![](/images/banners/hintoncubes-2.jpg){width=600 fig-alt="Banner image: Hinton's 'Views of the Tesseract'"}
+![](/images/banners/hintoncubes-2.jpg){width=600 fig-alt=""}
 ::::
 
 <!-- Main content -->
