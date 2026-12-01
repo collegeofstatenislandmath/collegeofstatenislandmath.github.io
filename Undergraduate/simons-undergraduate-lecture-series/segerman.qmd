@@ -8,3 +8,11 @@ about:
   template: solana
   image-width: 35%
 ---
+
+Mathematicians get up to all sorts. Geometers and Topologists in particular occupy a world of inconceivable shapes, concepts and dimensions. But how do you visualise such ideas?. Sure, there's computer graphics, but what about over here, in the real world?
+
+In this lecture Henry Segerman will show just how it can be done with a dazzling array of 3D prints, virtual reality and even spherical video. Most of all, he displays the intrinsic beauty of mathematics.
+
+## This same lecture at The University of Oxford:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/c9-WlKz8Frs?si=rJVwbtnyIiqa02Q-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
