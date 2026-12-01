@@ -14,8 +14,8 @@ You need **two** things
 ## ClASS KEY
 
 Your instructor should have this information by the first week of class.
-Every section has its own key. It will have 3 ‘fields’ or parts:
-`csi.cuny #### ####` --  “`csi.cuny`” followed by 2 four-digit numbers.
+Every section has its own key. It will have 3 ‘fields' or parts:
+`csi.cuny #### ####` --  "`csi.cuny`" followed by 2 four-digit numbers.
 
 ## ACCESS CODE
 
@@ -37,26 +37,26 @@ wrapped along with the Access Code.
 
 1. Go to www.webassign.net
 
-2. Click on “Have a class key?”
+2. Click on "Have a class key?"
 
 3. Enter the class key and click Submit.
 
-4. If the correct class and section is listed, click “Yes,this is my class.
+4. If the correct class and section is listed, click "Yes,this is my class.
 
 5. Registration:
 
-i.- First-Time Users: Select “I need to create WebAssign account”. Enter
-requested information and click “Create My Account.” Remember to write
+i.- First-Time Users: Select "I need to create WebAssign account". Enter
+requested information and click "Create My Account." Remember to write
 down the username and password you just created!
 
-ii. Returning Users: Select “I already have a Webassign account”. Enter
-your account information and click “Continue.”
+ii. Returning Users: Select "I already have a Webassign account". Enter
+your account information and click "Continue."
 
 ## Part II: Log in, provide access code and do homework
 
 1. Continuing from part I, click the login button. You will be redirected
-to the main page. Now you can log in. Please note that your “Institution
-Code” is csi.cuny
+to the main page. Now you can log in. Please note that your "Institution
+Code" is csi.cuny
 
 2. You are then prompted to
 
@@ -66,7 +66,7 @@ ii. Enter the Code Purchased with the Text at Bookstore.
 
 iii. Continue using 5 day trial period. (You have 5 days to purchase the
 book or online credit card purchase.)
-Select one of these options, follow the prompts and you’re ready to
+Select one of these options, follow the prompts and you're ready to
 start doing your homework. (Access Codes are good for one semester
 only.)
 

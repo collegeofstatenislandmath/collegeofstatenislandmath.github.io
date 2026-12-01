@@ -9,8 +9,8 @@ about:
   image-width: 100%
 ---
 
-It’s (almost) Pi Day! A time to honor the beauty of circles, the brilliance of
-3.1415..., and the joy of discovery. Let’s celebrate with creativity,
+It's (almost) Pi Day! A time to honor the beauty of circles, the brilliance of
+3.1415..., and the joy of discovery. Let's celebrate with creativity,
 curiosity, and maybe even dessert!
 
 **FOOD AND REFRESHMENTS PROVIDED!**

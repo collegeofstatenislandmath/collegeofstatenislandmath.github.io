@@ -31,7 +31,7 @@ Accessible PDFs, as opposed to regular PDFs, prioritize inclusivity and provide 
 
 * Forms and interactive elements. Accessible PDFs have properly labeled and accessible form fields and interactive elements. Regular PDFs often lack proper labeling.
 
-* Metadata and language specification. Accessible PDFs include accurate metadata and specify the document’s language. Regular PDFs may lack metadata or language specification.
+* Metadata and language specification. Accessible PDFs include accurate metadata and specify the document's language. Regular PDFs may lack metadata or language specification.
 
 
 ### Adobe products
