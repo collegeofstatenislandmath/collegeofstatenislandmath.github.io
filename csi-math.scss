@@ -43,6 +43,12 @@ table.quarto-listing-table td .listing-date {
   margin: 0;
 }
 
+// Faculty/Staff h5's were converted to h2's to fix a11y
+h2.h5 {
+  border: 0;
+  font-weight: bold;
+}
+
 // A11y contrast
 .quarto-announcement-content a {
   color: #255dd9;

@@ -6,4 +6,8 @@ listing:
   image-height: 250px
   page-size: 36
   sort: lastname
+  template: ../_people-grid.ejs.md
+  template-params:
+    image-height: 250px
+    show-description: true
 ---
