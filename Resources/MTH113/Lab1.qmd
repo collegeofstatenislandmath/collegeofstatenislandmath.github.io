@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 1: Getting Started with StatCrunch"
+title: "Project 1"
+subtitle: "Getting Started with StatCrunch"
 ---
 
 StatCrunch is a statistical software package that can be accessed via the internet from any computer. We will use this package to analyze data during computer laboratory sessions in MTH 113. The purpose of this first lab assignment is to provide a brief introduction to StatCrunch and familiarize you with several useful features.[^1]

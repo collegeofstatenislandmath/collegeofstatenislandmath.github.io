@@ -10,6 +10,8 @@ website:
       contents: People
     - title: Undergraduate
       contents: Undergraduate
+    - title: "Instructor Resources"
+      contents: Resources
     - title: ADA Compliance
       contents: ADA
 ##

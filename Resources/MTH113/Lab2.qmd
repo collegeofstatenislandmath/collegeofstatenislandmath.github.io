@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 2: Describing, Exploring, and Comparing Data - Graphically"
+title: "Project 2"
+subtitle: "Describing, Exploring, and Comparing Data - Graphically"
 ---
 
 In today's lab we will explore creating and interpreting graphs such as bar plots, pie graphs, and histograms, as well as frequency tables, in StatCrunch.

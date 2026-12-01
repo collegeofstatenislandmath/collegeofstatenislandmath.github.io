@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 5: The Normal Distribution"
+title: "Project 5"
+subtitle: "The Normal Distribution"
 ---
 
 In this project, you are going to explore how to use software in order to calculate probabilities for normal distributions. You won't need to consult the probability table for the standard normal distribution, and you won't need to calculate $z$-scores to find probabilities for nonstandard normal distributions. Here is the procedure for finding probabilities or values (percentiles) for normal distributions using StatCrunch.[^1]

@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 8: Hypothesis Testing"
+title: "Project 8"
+subtitle: "Hypothesis Testing"
 ---
 
 Today's topic is hypothesis testing. Here is the general procedure, very similar to the calculation of confidence intervals. The built-in hypothesis tests of StatCrunch use the $P$-value method instead of the critical value method.

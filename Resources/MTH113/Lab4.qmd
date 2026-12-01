@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 4: Exploring Probabilities"
+title: "Project 4"
+subtitle: "Exploring Probabilities"
 ---
 
 Today's lab will allow us to further explore the concept of probability through the use of simulation.

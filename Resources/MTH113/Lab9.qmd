@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 9: Goodness-of-Fit, Contingency Tables, Linear Regression"
+title: "Project 9"
+subtitle: "Goodness-of-Fit, Contingency Tables, Linear Regression"
 ---
 
 Today's topics are goodness-of-fit, contingency tables and linear regression. First, here are the general procedures for a goodness-of-fit analysis:
