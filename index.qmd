@@ -34,18 +34,18 @@ listing:
 :::: {.grid}
 ::::: {.g-col-12 .g-col-lg-9}
 
-{{< include news.qmd >}}
+{{< include _news.qmd >}}
 
 :::::: {.d-block .d-lg-none}
-{{< include sidebar-inline.qmd >}}
+{{< include _sidebar-inline.qmd >}}
 ::::::
 
-{{< include blurbs.qmd >}}
+{{< include _blurbs.qmd >}}
 
 :::::
 
 ::::: {.g-col-lg-3 .d-none .d-lg-block}
-{{< include sidebar.qmd >}}
+{{< include _sidebar.qmd >}}
 :::::
 ::::
 
