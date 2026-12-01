@@ -19,31 +19,31 @@ Brightspace and attempts to access the questions from there.
 
 ## Instructions
 
-* In Brightspace, go the course, and then go to “Content”, then “Add a module” to create a place to store the
+* In Brightspace, go the course, and then go to "Content", then "Add a module" to create a place to store the
   link(s) to WeBWorK.
 
-* From the module, follow “Existing Activities” => “WeBWorK Assignment"
+* From the module, follow "Existing Activities" => "WeBWorK Assignment"
 
 ![](brightspace-add-webwork-module.png){width=600 fig-alt="Brightspace existing activities screenshot"}
 
 * The first time this link is followed, you will see an error message saying that there is no WeBWorK 
-  course associated with the Brightspace course. The message contains a "Context ID”.  You will need to 
+  course associated with the Brightspace course. The message contains a "Context ID".  You will need to 
   copy and paste this number into WeBWorK to link the two courses.
 
 ![](brightspace-context-id.png){width=600 fig-alt="Brightspace Context ID screenshot"}
 
-* Now log in to the WeBWorK course.  Follow the links to "Course Configuration” => LTI.  Paste the 
-  "Context ID” number in as "LMS Context ID”.
+* Now log in to the WeBWorK course.  Follow the links to "Course Configuration" => LTI.  Paste the 
+  "Context ID" number in as "LMS Context ID".
 
 ![](webwork-paste-id.png){width=800 fig-alt="WeBWorK Course Configuration screenshot"}
 
-* Go back to Brightspace and follow the link  “Existing Activities” => “WeBWorK Assignment”, and you should
+* Go back to Brightspace and follow the link  "Existing Activities" => "WeBWorK Assignment", and you should
   see the following menu:
 
   Available Content:
    *  Assignments (Course Home): 
-  Choosing this will create one link to WeBWorK for students and creates one grade book column called “WeBWorK
-  Assignments” with 100(%) grade possible.
+  Choosing this will create one link to WeBWorK for students and creates one grade book column called "WeBWorK
+  Assignments" with 100(%) grade possible.
    *  Visible Sets:
    *  Select all sets
    *  List of Individual sets ...
@@ -63,7 +63,7 @@ gradebook columns.  Here are instructions to do that:
   end of the file: $LTIGradeMode='homework';
 
 * Go back to the Brightspace course and select one or more of the sets from the list. Note that only
-  assignments made visible in WeBWorK are listed. After "Submit Choices” is  clicked, the associated grade
+  assignments made visible in WeBWorK are listed. After "Submit Choices" is  clicked, the associated grade
   book items should be also created.
 
 

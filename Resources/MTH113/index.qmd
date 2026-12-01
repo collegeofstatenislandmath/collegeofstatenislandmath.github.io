@@ -1,0 +1,21 @@
+---
+title: MTH113
+order: 113
+---
+
+StatCrunch labs:
+
+* [Lab1](./Lab1.qmd)
+* [Lab2](./Lab2.qmd)
+* [Lab3](./Lab3.qmd)
+* [Lab4](./Lab4.qmd)
+* [Lab5](./Lab5.qmd)
+* [Lab6](./Lab6.qmd)
+* [Lab7](./Lab7.qmd)
+* [Lab8](./Lab8.qmd)
+* [Lab9](./Lab9.qmd)
+
+----
+
+* [MTH113](./MTH113.pdf)
+* [StudentInstructionsGeneral](./StudentInstructionsGeneral.pdf)

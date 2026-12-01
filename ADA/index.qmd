@@ -10,7 +10,7 @@ Part of the settlement included:
 
 * The prompt availability of accessible course materials by the start of the relevant course or as soon as practicable based upon early consultations with affected students;
 
-* Information Technology accessibility consistent with the latest Web Content Accessibility Guidelines, including via verification of the accessibility of third-party learning products and of instructors’ awareness of accessibility requirements for instructor-created content;
+* Information Technology accessibility consistent with the latest Web Content Accessibility Guidelines, including via verification of the accessibility of third-party learning products and of instructors' awareness of accessibility requirements for instructor-created content;
 
 These pages attempt to make aware the  accessibility requirements for instructor-created content, as commonly done in a mathematics class.
 

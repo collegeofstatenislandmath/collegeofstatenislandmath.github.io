@@ -4,7 +4,7 @@ title: Calculus Textbook Recommendations
 
 Students taking only one semester of Calculus are suggested to buy the 1- term access to Achieve.
 
-- Access to the online book expires after Achieve subscription expires. If students want to have a hard copy of the book, students can choose the “Loose- leaf” option above.
+- Access to the online book expires after Achieve subscription expires. If students want to have a hard copy of the book, students can choose the "Loose- leaf" option above.
 
 ::: {.callout-note}
 ## Students planning on taking more than one semester of Calculus:

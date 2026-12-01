@@ -242,7 +242,7 @@ Differential Geometry allows also to explain and describe the
 beautiful surfaces created by playing with soap bubbles. They are in
 fact examples of "minimal surfaces", a family of geometrical object
 that turns out to be quite relevant in applications. The above picture
-is the famous “catenoid” already studied by Euler.
+is the famous "catenoid" already studied by Euler.
 
 In the applied world, Differential Geometry allows to design shapes
 used in everyday life, and is helpful when looking for a minimal path
