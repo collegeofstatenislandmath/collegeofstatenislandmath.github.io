@@ -9,7 +9,7 @@ tpl = mt"""
 ---
 title: {{{:NM}}}
 image: {{#:IMG}}{{{:IMG}}}{{/:IMG}}{{^:IMG}}./default.png{{/:IMG}}
-image-alt: {{{:NM}}}
+image-alt: "Headshot of {{{:NM}}}"
 description: {{:RANK}}
 lastname: {{{:LASTNAME}}}
 about:

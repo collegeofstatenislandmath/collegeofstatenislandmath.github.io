@@ -1,7 +1,7 @@
 ---
 title: Chris Conidis
 image: /images/people/conidis-headshot.jpg
-image-alt: Chris Conidis
+image-alt: "Headshot of Chris Conidis"
 description: Associate Professor
 lastname: Conidis
 about:

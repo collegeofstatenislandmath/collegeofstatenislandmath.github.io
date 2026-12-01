@@ -1,7 +1,7 @@
 ---
 title: Zheng Huang
 image: /images/people/zeno-headshot.jpg
-image-alt: Zheng Huang
+image-alt: "Headshot of Zheng Huang"
 description: Professor
 lastname: Huang
 about:

@@ -1,7 +1,7 @@
 ---
 title: Stephen Wollman
 image: /images/people/wollman-headshot.jpg
-image-alt: Stephen Wollman
+image-alt: "Headshot of Stephen Wollman"
 description: Emeritus Professor
 lastname: Wollman
 about:

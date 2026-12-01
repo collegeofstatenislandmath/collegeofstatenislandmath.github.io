@@ -1,7 +1,7 @@
 ---
 title: Antonia Foldes
 image: /images/people/foldes-headshot.jpg
-image-alt: Antonia Foldes
+image-alt: "Headshot of Antonia Foldes"
 description: Emeritus Professor
 lastname: Foldes
 about:

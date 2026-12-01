@@ -1,7 +1,7 @@
 ---
 title: Allen Tesdall
 image: /images/people/tesdall-headshot.jpg
-image-alt: Allen Tesdall
+image-alt: "Headshot of Allen Tesdall"
 description: Associate Professor
 lastname: Tesdall
 about:

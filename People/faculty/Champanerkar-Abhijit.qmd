@@ -1,7 +1,7 @@
 ---
 title: Abhijit Champanerkar
 image: /images/people/champanerkar-headshot.jpg
-image-alt: Abhijit Champanerkar
+image-alt: "Headshot of Abhijit Champanerkar"
 description: Professor and Chair
 lastname: Champanerkar
 about:

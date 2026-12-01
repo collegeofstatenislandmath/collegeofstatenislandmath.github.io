@@ -1,7 +1,7 @@
 ---
 title: Tobias Johnson
 image: /images/people/johnson-headshot.jpg
-image-alt: Tobias Johnson
+image-alt: "Headshot of Tobias Johnson"
 description: Associate Professor
 lastname: Johnson
 about:

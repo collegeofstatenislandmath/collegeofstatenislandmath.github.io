@@ -1,7 +1,7 @@
 ---
 title: Prabudh Misra
 image: ./default.png
-image-alt: Prabudh Misra
+image-alt: "Headshot of Prabudh Misra"
 description: Emeritus Professor
 lastname: Misra
 about:

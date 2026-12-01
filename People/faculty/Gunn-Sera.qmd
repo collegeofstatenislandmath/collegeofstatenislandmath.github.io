@@ -1,7 +1,7 @@
 ---
 title: Sera Gunn
 image: /images/people/gunn-headshot.jpg
-image-alt: Sera Gunn
+image-alt: "Headshot of Sera Gunn"
 description: Doctoral Lecturer
 lastname: Gunn
 about:

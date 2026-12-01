@@ -1,7 +1,7 @@
 ---
 title: John Verzani
 image: /images/people/verzani-headshot.jpg
-image-alt: John Verzani
+image-alt: "Headshot of John Verzani"
 description: Professor
 lastname: Verzani
 about:

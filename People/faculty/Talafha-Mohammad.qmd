@@ -1,7 +1,7 @@
 ---
 title: Mohammad Talafha
 image: /images/people/talafha-headshot.jpg
-image-alt: Mohammad Talafha
+image-alt: "Headshot of Mohammad Talafha"
 description: Doctoral Lecturer
 lastname: Talafha
 about:

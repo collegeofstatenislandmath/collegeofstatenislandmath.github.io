@@ -1,7 +1,7 @@
 ---
 title: Tobias Schaefer
 image: /images/people/schaefer-headshot.jpg
-image-alt: Tobias Schaefer
+image-alt: "Headshot of Tobias Schaefer"
 description: Professor
 lastname: Schaefer
 about:

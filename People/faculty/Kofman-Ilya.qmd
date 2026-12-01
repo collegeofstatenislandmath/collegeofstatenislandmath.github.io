@@ -1,7 +1,7 @@
 ---
 title: Ilya Kofman
 image: /images/people/ilya-headshot.jpg
-image-alt: Ilya Kofman
+image-alt: "Headshot of Ilya Kofman"
 description: Professor
 lastname: Kofman
 about:
