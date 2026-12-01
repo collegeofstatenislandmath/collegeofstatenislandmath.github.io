@@ -5,8 +5,8 @@ using Markdown
 
 function (@main)(args)
     # Display as a sidebar on larger screens and in the main body on smaller devices
-    file_side = "sidebar.qmd"
-    file_inline = "sidebar-inline.qmd"
+    file_side = "_sidebar.qmd"
+    file_inline = "_sidebar-inline.qmd"
 
     # adjust here
     # both course links and quick links
