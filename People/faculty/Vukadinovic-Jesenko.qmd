@@ -1,7 +1,7 @@
 ---
 title: Jesenko Vukadinovic
 image: ./default.png
-image-alt: Jesenko Vukadinovic
+image-alt: "Headshot of Jesenko Vukadinovic"
 description: Professor
 lastname: Vukadinovic
 about:

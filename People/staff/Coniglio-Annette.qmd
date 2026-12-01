@@ -1,7 +1,7 @@
 ---
 title: Annette Coniglio
 image: default.png
-image-alt: "default image"
+image-alt: ""
 description: Administrative Assistant
 ---
 

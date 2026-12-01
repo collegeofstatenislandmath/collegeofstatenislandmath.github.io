@@ -1,7 +1,7 @@
 ---
 title: Wladimir Pribitkin
 image: /images/people/pribitkin-headshot.jpg
-image-alt: Wladimir Pribitkin
+image-alt: "Headshot of Wladimir Pribitkin"
 description: Professor
 lastname: Pribitkin
 about:

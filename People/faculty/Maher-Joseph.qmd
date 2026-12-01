@@ -1,7 +1,7 @@
 ---
 title: Joseph Maher
 image: /images/people/maher-headshot.jpg
-image-alt: Joseph Maher
+image-alt: "Headshot of Joseph Maher"
 description: Professor
 lastname: Maher
 about:

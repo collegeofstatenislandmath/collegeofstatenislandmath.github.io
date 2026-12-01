@@ -2,6 +2,7 @@
 title: Staff in the Math Department
 listing:
   type: grid
-  fields: [title, image, author]  
+  fields: [title, image, author]
+  template: ../_people-grid.ejs.md
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Kevin O'Bryant
 image: /images/people/obryant-headshot.jpg
-image-alt: Kevin O'Bryant
+image-alt: "Headshot of Kevin O'Bryant"
 description: Professor
 lastname: O'Bryant
 about:

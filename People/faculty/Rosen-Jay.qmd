@@ -1,7 +1,7 @@
 ---
 title: Jay Rosen
 image: ./default.png
-image-alt: Jay Rosen
+image-alt: "Headshot of Jay Rosen"
 description: Distinguished Professor
 lastname: Rosen
 about:

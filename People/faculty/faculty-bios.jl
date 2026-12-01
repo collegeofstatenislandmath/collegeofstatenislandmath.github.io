@@ -1,4 +1,22 @@
 bios = Dict(
+"Andras Balogh" => """
+Andras Balogh holds a Ph.D. in Mathematics from Texas Tech University, an M.S.
+in Applied Mathematics from the University of Texas at Dallas, and a B.S.
+in Mathematics from the University of Szeged, Hungary. Before joining the
+Department of Mathematics at the College of Staten Island, CUNY, as a
+Doctoral Lecturer,  he has held academic positions at the University of
+California, San Diego; the University of Texas–Pan American, where he also
+served as department chair; and the University of Texas Rio Grande Valley.
+His research interests include computational modeling and high-performance
+parallel computing in applied mathematics and stochastic processes, and
+control theory of distributed parameter systems, as well as innovative
+approaches in mathematics education. He has coauthored manuscripts on
+curriculum innovation in Calculus I and contributed to grant-funded
+projects supporting undergraduate and graduate mathematics education. He
+has also served on editorial boards for leading journals, including the
+*International Journal of Robust and Nonlinear Control and the Journal of
+Education Sciences*.
+""",
 "Carlo Lancellotti" => """
 Dr. Lancellotti's field of interest is Mathematical Physics, with
 special emphasis on non-equilibrium statistical mechanics.
