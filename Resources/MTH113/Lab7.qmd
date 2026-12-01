@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 7: Confidence Intervals, Continued"
+title: "Project 7"
+subtitle: "Confidence Intervals, Continued"
 ---
 
 In today's project, you'll learn how to use software in order to calculate confidence intervals for the mean, using the normal distribution and the $t$-distribution. Here is how it works:

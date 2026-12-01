@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 6: Confidence Intervals with Known Standard Deviation"
+title: "Project 6"
+subtitle: "Confidence Intervals with Known Standard Deviation"
 ---
 
 Today we are going to experiment with confidence intervals for the population mean. We are going to use the methods that were developed in class for estimating the population mean when the population standard deviation is known.

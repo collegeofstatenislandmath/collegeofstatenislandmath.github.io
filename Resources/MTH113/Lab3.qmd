@@ -1,5 +1,6 @@
 ---
-title: "Computer Lab Project No. 3: Describing, Exploring, and Comparing Data - Numerically"
+title: "Project 3"
+subtitle: "Describing, Exploring, and Comparing Data - Numerically"
 ---
 
 In today's lab we will explore obtaining and analyzing numerical summary statistics such as mean and standard deviation in StatCrunch. We will also study boxplots.
