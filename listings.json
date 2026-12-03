@@ -7,18 +7,6 @@
     ]
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/news/math-exposition-2026.html",
-      "/news/banisher-demo-2026.html",
-      "/news/higher-math-session-2026.html",
-      "/news/halloween2026.html",
-      "/news/gunntalk.html",
-      "/news/counted-out.html",
-      "/news/pi-day-2026.html"
-    ]
-  },
-  {
     "listing": "/Undergraduate/simons-undergraduate-lecture-series/index.html",
     "items": [
       "/Undergraduate/simons-undergraduate-lecture-series/counted-out.html",
@@ -31,6 +19,18 @@
       "/Undergraduate/simons-undergraduate-lecture-series/lamb.html",
       "/Undergraduate/simons-undergraduate-lecture-series/cederbaum.html",
       "/Undergraduate/simons-undergraduate-lecture-series/morgan.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/math-exposition-2026.html",
+      "/news/banisher-demo-2026.html",
+      "/news/higher-math-session-2026.html",
+      "/news/halloween2026.html",
+      "/news/gunntalk.html",
+      "/news/counted-out.html",
+      "/news/pi-day-2026.html"
     ]
   },
   {
