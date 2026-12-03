@@ -12,7 +12,3 @@ about:
 Enter the whimsical world of bubbles and learn how deep mathematical truths are hidden within their shimmering surfaces. Join mathematician Frank Morgan for an evening of demonstrations, prizes, and hands-on creation of bubbles in surprising shapes.
 
 Math Encounters is a public presentation series celebrating the spectacular world of mathematics and presented by the Simons Foundation and the Museum of Mathematics.
-
-## The same lecture at The National Museum of Mathematics
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FDfXym9VWwQ?si=-HHW28ucJSJPAFkC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
