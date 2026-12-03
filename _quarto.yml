@@ -12,6 +12,8 @@ website:
       contents: Undergraduate
     - title: "Instructor Resources"
       contents: Resources
+    - title: Archives
+      contents: archive
     - title: ADA Compliance
       contents: ADA
 ##

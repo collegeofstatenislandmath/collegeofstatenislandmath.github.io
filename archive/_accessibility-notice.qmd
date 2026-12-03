@@ -1,0 +1,15 @@
+::: {.callout-important}
+### Accessibility notice
+This page and the content on it is part of the Mathematics Department's web
+archive. The material here is no longer maintained and may not be accessible to
+all users. In particular, it may not conform to WCAG 2.1 AA accessibility
+standards.
+
+This archive is retained exclusively for historical reference, research, and
+recordkeeping and is left unmodified since archiving.
+
+To request an accessible alternative to any material here, contact the
+Mathematics
+Department at
+[mathematics@csi.cuny.edu](mailto:mathematics@csi.cuny.edu).
+:::
