@@ -1,0 +1,44 @@
+---
+title: Honors Theses Archive
+date: December 2, 2026
+---
+
+{{< include _accessibility-notice.qmd >}}
+
+Here are some of the Honors Theses written by recent graduates.
+
+* Adam Bougaev (2024) [A Deep Dive into Activated Random Walks and Layer Percolation](theses-archive/2024-bougaev.pdf)
+
+* Kenny Feng (2024) [Analysis of All the End Game Possibilities in Catch-up](theses-archive/2024-feng.pdf)
+
+* John Galindo (2024) [The Galois Correspondence](theses-archive/2024-galindo.pdf)
+
+* Janet Axelrud (2023) [Spatial Dynamics of Argentine Tango](https://www.youtube.com/watch?v=Qlv8jtOz9Mo&pp=ygUOamFuZXQgYWtzZWxydWQ%3D)
+
+* Eric Connelly (2021) [Theory and Applications of Topological Data Analysis](theses-archive/2021-connelly.pdf)
+
+* Dajana Avxhi (2020) [The Kuramoto Model for Noisy oscillators](theses-archive/2020-avxhi.pdf)
+
+* Serena DiLeonardo (2018) [Stochastic Population dynamics](theses-archive/2018-dileonardo.pdf)
+
+* Keven Calderon (2018) [Coupled Oscillators and Applications to Human Sleep and Circadian Rhythms](theses-archive/2018-calderon.pdf)
+
+* Brian Fox (2018) [The Magic Theorem: There are only 17 Symmetric Planar Patterns](theses-archive/2018-fox.pdf)
+
+* [Rayan Ibrahim (2018)](https://raymaths.github.io/) [Introducing 3-path Domination in Graphs](theses-archive/2018-ibrahim.pdf)
+
+* Amanda Ciaramella (2016) [Easy as pi](./theses-archive/2016-ciaramella.pdf)
+
+* Almira Duka (2016) [Patterns in Rubik's Cube](theses-archive/2016-duka.pdf)
+
+* Martin Lapinski (2016) [Counting and Burnside's Lemma](theses-archive/2016-lapinski.pdf)
+
+* Bassem Nawar (2016) [Stochatic Differential Equations, Monte-Carlo Simulations, and the Statistics of Randomly Advected Triangles](theses-archive/2016-nawar.pdf)
+
+* Lilani Seneviratne (2016) [Coupled Oscillators and Applications to Human Sleep and Circadian Rhythms](theses-archive/2016-seneviratne.pdf)
+
+* Keith Thompson (2016) [Option Pricing: Foreign Exchange and Quantos](theses-archive/2016-thompson.pdf)
+
+* Ariana Zuberovic (2016) [Modelling the Value of Project Labor Agreements: The No-Strike Clause Option](theses-archive/2016-zuberovic.pdf)
+
+* [Jonathan Maltz (2010)](https://www.linkedin.com/in/jemaltz/) [Lattice Basis Reduction and Knapsack Cryptosystems](theses-archive/2010-maltz.pdf)
