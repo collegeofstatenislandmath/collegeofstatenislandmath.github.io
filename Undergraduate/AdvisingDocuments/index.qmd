@@ -11,7 +11,7 @@ order: 1
 
 -   Degree Requirements for
     [B.S. in Mathematics](Degree_Req_BS_in_Math_Fall2024.pdf)
-    and Gen Ed [recommended courses.](Math_GenEd.pdf)
+    and Gen Ed [recommended courses.](Math_GenEd.qmd)
 -   Eight semester sample schedule (Math)
     [starting with Calculus.](MathematicsBS_DegreeMap.pdf)
 
