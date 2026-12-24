@@ -8,8 +8,7 @@ order: 0
 -   MTH 034 *Elements of Intermediate Algebra*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%2034)
     [\[Syllabus\]](Syllabi/MTH034-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH034)
+    \[Role/Learning Goals\]
 
 ## General education offerings
 
@@ -26,23 +25,15 @@ requirement.
     [\[Role/Learning
     Goals\]](LearningGoals/MTH102)
 
--   MTH 103 *Mathematical Ideas*
-    [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20103)
-    [\[Syllabus\]](Syllabi/MTH103-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH103)
-
 -   MTH 104 *Thinking Mathematically*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20104)
     [\[Syllabus\]](Syllabi/MTH104-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH104)
+    \[Role/Learning Goals\]
 
 -   MTH 111 *Introduction to Probability and Statistics with Integrated Review*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20111)
     [\[Syllabus\]](Syllabi/MTH111-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH111)
+    \[Role/Learning Goals\]
 
 -   MTH 113 *Introduction to Probability and Statistics*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20113)
@@ -58,18 +49,11 @@ requirement.
 These courses are taught by the math class, but intended as a service
 for students intending to major in other disciplines.
 
--   MTH 108 *Medical Dosage Calculations*
-    [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20108)
-    [\[Syllabus\]](Syllabi/MTH108-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH108)
-
-    This course in only intended for nursing students.
-
 -   MTH 119 *Business Pre-Calculus with Algebra Review*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses/1585021/general-aoYks)
     [\[Syllabus\]](Syllabi/MTH119-syllabus.pdf)
-    [\[Role/Learning Goals\]](LearningGoals/MTH119)
+    [\[Role/Learning
+    Goals\]](LearningGoals/MTH119)
 
 -   MTH 121 *Business Pre-Calculus*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20121)
@@ -80,8 +64,7 @@ for students intending to major in other disciplines.
 -   MTH 122 *Functions and Models in College Algebra*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20122)
     [\[Syllabus\]](Syllabi/MTH122-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH122)
+    \[Role/Learning Goals\]
 
     The course is intended primarily for students in social sciences or humanities; those planning to major in Science, Letters, and Society, or in business or STEM fields should consult the Catalog for the appropriate course.
 
@@ -123,8 +106,7 @@ or perhaps business.
 -   MTH 125 *College Algebra and Trigonomety*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20125)
     [\[Syllabus\]](Syllabi/MTH125-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH125)
+    \[Role/Learning Goals\]
 
     (A version of MTH 123 with more time on task.)
 
@@ -154,7 +136,7 @@ or perhaps business.
     an A or B in MTH 123.
 
 -   MTH 231 *Analytic Geometry and Calculus I*
-    [\[Catalog\]](http://csicuny.smartcatalogiq.com/Current/Undergraduate-Catalog/Courses/MTH-Mathematics/200/MTH-231)
+    [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20231)
     [\[Syllabus\]](Syllabi/MTH231-syllabus.pdf)
     [\[Role/Learning
     Goals\]](LearningGoals/MTH231)
@@ -162,7 +144,7 @@ or perhaps business.
 -   MTH 229 *Calculus Computer Laboratory*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20229)
     [\[Syllabus\]](Syllabi/MTH229-syllabus.pdf)
-    [M-files](MTH229)
+    [M-files](/Resources/MTH229)
     [\[Role/Learning
     Goals\]](LearningGoals/MTH229)
 
@@ -179,13 +161,9 @@ or perhaps business.
 
 -   MTH 233 *Analytic Geometry and Calculus III*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20233)
-    [Syllabus](Syllabi/MTH233-syllabus.pdf)
+    [\[Syllabus\]](Syllabi/MTH233-syllabus.pdf)
     [\[Role/Learning
     Goals\]](LearningGoals/MTH233)
-
--   MTH 235 *Accelerated Calculus I*
-    [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20235)
-    [\[Syllabus\]](Syllabi/MTH235-syllabus.pdf)
 
 The math major also has a computer requirement that may be satisfied by
 taking MTH 214 or
@@ -214,12 +192,11 @@ The math major requires 6 non-elective, 300-level math courses.
 -   MTH 330 *Applied Mathematical Analysis I*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20330)
     [\[Syllabus\]](Syllabi/MTH330-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH300)
+    \[Role/Learning Goals\]
 
 -   MTH 334 *Differential Equations*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20334)
-    [\[Syllabus\]](Syllabi/MTH334-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH334)
 
@@ -254,7 +231,7 @@ from the following list.
 
 -   MTH 306 *History of Mathematical Thought*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20306)
-    [\[Syllabus\]](Syllabi/MTH306-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH306)
 
@@ -302,9 +279,8 @@ from the following list.
 
 -   MTH 349 *Cryptology*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20349)
-    [\[Syllabus\]](Syllabi/MTH349-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH349)
+    \[Syllabus\]
+    \[Role/Learning Goals\]
 
 -   MTH 350 *Mathematical Logic*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20350)
@@ -321,19 +297,20 @@ from the following list.
 -   MTH 372 *Practical Machine Learning*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20372)
     [\[Syllabus\]](Syllabi/MTH372-syllabus.pdf)
-    [\[Role/Learning Goals\]](LearningGoals/MTH372)
+    [\[Role/Learning
+    Goals\]](LearningGoals/MTH372)
 
 ### 400-level courses
 
 -   MTH 410 *Mathematical Statistics I*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20410)
-    [\[Syllabus\]](Syllabi/MTH410-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH410)
 
 -   MTH 411 *Mathematical Statistics II*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20411)
-    [\[Syllabus\]](Syllabi/MTH411-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH411)
 
@@ -351,31 +328,30 @@ from the following list.
 
 -   MTH 430 *Partial Differential Equations*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20430)
-    [\[Syllabus\]](Syllabi/MTH430-syllabus.pdf)
-    [\[Role/Learning
-    Goals\]](LearningGoals/MTH430)
+    \[Syllabus\]
+    \[Role/Learning Goals\]
 
 -   MTH 431 *Complex Analysis*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20431)
-    [\[Syllabus\]](Syllabi/MTH431-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH431)
 
 -   MTH 435 *Nonlinear Dynamics and Chaos*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20435)
-    [\[Syllabus\]](Syllabi/MTH435-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH435)
 
 -   MTH 437 *Introduction to Mathematical Modeling*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20437)
-    [\[Syllabus\]](Syllabi/MTH437-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH437)
 
 -   MTH 440 *Foundations of Mathematics*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20440)
-    [\[Syllabus\]](Syllabi/MTH440-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH440)
 
@@ -387,7 +363,7 @@ from the following list.
 
 -   MTH 442 *Abstract Algebra*
     [\[Catalog\]](https://csi-undergraduate.catalog.cuny.edu/courses?sortBy=code&page=1&cq=mth%20442)
-    [\[Syllabus\]](Syllabi/MTH442-syllabus.pdf)
+    \[Syllabus\]
     [\[Role/Learning
     Goals\]](LearningGoals/MTH442)
 
