@@ -1,75 +1,51 @@
 ---
-title: Webassign instructions
+title: WebAssign Instructions
 ---
 
-Mth123 and Mth130 Student Online Homework Registration/Enrollment Process for
-the [www.webassign.net](https://www.webassign.net) website. This is a Self-enrollment system:
+MTH 123 and MTH 130 students can register for and access online homework at [https://www.webassign.net](https://www.webassign.net). This is a self-enrollment process.
 
-You need **two** things
+You need **two** items:
 
-* You enroll in your section on the webassign site using a **CLASS KEY**
-* You gain access to the online course materials in that section when entering an **ACCESS CODE**.
+- A **class key** to enroll in the appropriate class section on Web Assign.
+- An **access code** to gain access to the online course materials in that section.
 
+::: {.callout-warning}
+WebAssign allows you to access materials on a 14 day trial basis. If you are not able to purchase an access code within 14 days, contact your instructor *as soon as possible* to discuss options for completing the homework.
+:::
 
-## ClASS KEY
+## Class Key
 
-Your instructor should have this information by the first week of class.
-Every section has its own key. It will have 3 ‘fields' or parts:
-`csi.cuny #### ####` --  "`csi.cuny`" followed by 2 four-digit numbers.
+Your instructor should provide the class key by the first week of class. Every section has its own key. The key consists of three fields: `csi.cuny #### ####`, where `csi.cuny` is followed by two four-digit numbers.
 
-## ACCESS CODE
+## Access Code
 
-You purchase your Access Code (consists of a bunch of numbers & letters)
-from the publisher.
+You purchase an access code, which consists of numbers and letters, from the publisher.
 
-To obtain the Access Code, do one of the following:
+To obtain an access code, choose one of the following options:
 
-* For an online-only option (no paper book) you can do an online
-credit card purchase during part II of the process, below. The
-full contents of the Textbook along with many other features are
-included. Recommendation: If you plan to use a credit card, do
-not do so on campus.
+- **Online-only option:** Purchase access online with a credit card during Part II, below. This option includes the full textbook and many other features, but no printed book. If you plan to use a credit card, avoid doing so on campus.
+- **Printed textbook:** Purchase the textbook from the CSI Bookstore. The textbook is shrink-wrapped with the access code.
 
-* Purchase the Textbook from the CSI bookstore, it is shrink-
-wrapped along with the Access Code.
+## Part I: Create a login and register for the appropriate section
 
-## Part I: Create your logon ID and register in the appropriate section
+1. Go to [www.webassign.net](https://www.webassign.net).
+2. Click **Enter Class Key**.
+3. Select **Course Key** and enter the class key provided by your instructor.
+4. If the correct class and section are listed, click **Yes, this is my class**.
+5. Register:
+   - **First-time users:** Select **I need to create a Web Assign account**. Enter the requested information and click **Create My Account**. Write down the username and password you create.
+   - **Returning users:** Select **I already have a Web Assign account**. Enter your account information and click **Continue**.
 
-1. Go to www.webassign.net
+## Part II: Log in, enter the access code, and complete the homework
 
-2. Click on "Have a class key?"
+1. Continue from Part I and click the login button. You will be redirected to the main page, where you can log in. Your institution code is `csi.cuny`.
+2. Select one of the following options:
+   - Purchase an access code.
+   - Enter the access code purchased with the textbook at the bookstore.
+   - Continue using the fourteen-day trial period. You have fourteen days to purchase the textbook or an access code online.
 
-3. Enter the class key and click Submit.
+After you select an option, follow the prompts. Your access code is valid for one semester only.
 
-4. If the correct class and section is listed, click "Yes,this is my class.
+## Website Support
 
-5. Registration:
-
-i.- First-Time Users: Select "I need to create WebAssign account". Enter
-requested information and click "Create My Account." Remember to write
-down the username and password you just created!
-
-ii. Returning Users: Select "I already have a Webassign account". Enter
-your account information and click "Continue."
-
-## Part II: Log in, provide access code and do homework
-
-1. Continuing from part I, click the login button. You will be redirected
-to the main page. Now you can log in. Please note that your "Institution
-Code" is csi.cuny
-
-2. You are then prompted to
-
-i. Purchase an Access Code
-
-ii. Enter the Code Purchased with the Text at Bookstore.
-
-iii. Continue using 5 day trial period. (You have 5 days to purchase the
-book or online credit card purchase.)
-Select one of these options, follow the prompts and you're ready to
-start doing your homework. (Access Codes are good for one semester
-only.)
-
-----
-
-Problems with the Website? There is plenty of help available from the main site at [www.webassign.net](https://www.webassign.net), and also phone support toll free: (800) 955-8275
+If you encounter any issues, help is available from [WebAssign Support](https://webassign.com/support/student-support/). You can also contact toll-free phone support at (800) 955-8275.
