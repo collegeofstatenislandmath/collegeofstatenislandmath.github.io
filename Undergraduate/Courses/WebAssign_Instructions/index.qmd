@@ -3,7 +3,7 @@ title: Webassign instructions
 ---
 
 Mth123 and Mth130 Student Online Homework Registration/Enrollment Process for
-the [www.webassign.net](https:/www.webassign.net) website. This is a Self-enrollment system:
+the [www.webassign.net](https://www.webassign.net) website. This is a Self-enrollment system:
 
 You need **two** things
 
