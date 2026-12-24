@@ -1,0 +1,55 @@
+---
+title: General Education Courses Recommended for Math-Education Majors
+date: 2024-08-18
+css: larger-captions.css
+---
+
+::: {.callout-note}
+This is a summary. Please see the [MA712-BS program in the College of Staten Island Catalog](https://csi-undergraduate.catalog.cuny.edu/programs/MA712-BS) for full details. Also consult [Degree Works](https://degreeworks.cuny.edu) for individualized programs for students.
+
+Teacher Academy students should consult with their Teacher Academy advisor.
+:::
+
+## Common Core (30 credits)
+
+See the [CSI Common Core Requirements and Courses](https://csi-undergraduate.catalog.cuny.edu/pages/XfALMccUnaYjLlQsREnx) for a set of approved courses.
+
+| Credits | Requirement | Courses for Math-Education Majors |
+| --- | --- | --- |
+| 6 | English Composition | ENG 111 or ENG 111P (3 credits); ENG 151 (3 credits) |
+| 3 (4 for STEM majors) | Mathematics and Quantitative Reasoning | MTH 231 is recommended. Other courses that meet this requirement: MTH 123, MTH 125, MTH 130, MTH 230, MTH 232, MTH 233, or MTH 214. |
+| 3 | Life and Physical Sciences | The first science course of the one-year science sequence: AST 120, BIO 170, CHM 141, GEO 115, GEO 102, or PHY 120. PHY 120 is recommended. If placed in MTH 231, MTH 230, or MTH 229, follow the placement guidance for this requirement. |
+: Required Common Core (12 credits)
+
+| Credits | Requirement | Recommended Course for Math-Education Majors |
+| --- | --- | --- |
+| 3 | World Cultures and Global Issues (Bucket 1) | A 112-level language course, if needed; otherwise, any course with the FWG requirement designation. |
+| 3 | U.S. Experience in its Diversity (Bucket 2) | Any course with the FUS requirement designation. |
+| 3 | Creative Expression (Bucket 3) | Any course with the FCE requirement designation. |
+| 3 | Individual and Society (Bucket 4) | PSY 100 is required for 7–12 Mathematics majors. |
+| 3 | Scientific World (Bucket 5) | The second science course of the one-year sequence: AST 160, BIO 180 or 181, CHM 142 or 127, GEO 115 or 116, ESC 110 or 111, or PHY 160 or 161. PHY 160 is recommended. |
+| 3 | Any Additional Flexible Core Course (Bucket 6) | Any approved Flexible Core course. |
+: Flexible Common Core (18 credits), complete six courses from six buckets.
+
+## College Option (12 credits)
+
+| Credits | Requirement | Recommended Courses for Math-Education Majors |
+| --- | --- | --- |
+| 4 | Social and Scientific Analysis | EDP 220 is recommended (see note below). Alternatively, any approved 200-level course with the Social Science, Pluralism and Diversity, or Contemporary World attribute. |
+| 3–4 | TALA | Any approved 200-level course with the TALA, Pluralism and Diversity, or Contemporary World attribute. |
+| 1 credit / 2 hours | Science lab to accompany Life and Physical Sciences | BIO 171, CHM 121, GEO 103, GEO 116, PHY 121, or MTH 229. PHY 121 is recommended. |
+| 1 credit / 2 hours | Science lab to accompany Scientific World | BIO 181, CHM 127, GEO 116, ESC 111, or PHY 161. PHY 161 is recommended. |
+| 3–4 | 114-level language, if needed | 114-level language course. Other courses that meet this requirement include CSC 126, CSC 270, MTH 130, MTH 214, MTH 231, MTH 232, or MTH 233. |
+: College Option (12 credits)
+
+See the [CSI College Option Requirements and Courses](https://csi-archived-undergraduate-2025-2026.catalog.prod.coursedog.com/degree-requirements/general-education/csi-college-option-requirements-and-courses) for a list of approved courses.
+
+::: {.callout-note}
+EDP 220 satisfies the Plurality and Diversity requirement. If EDP 220 is used to satisfy the College Option Social and Scientific Analysis category, the Contemporary World requirement must be satisfied by a TALA course, and course choices may be limited.
+:::
+
+## Additional Requirements
+
+- At least six credits must be taken at the 200 level in the Flexible Common Core and/or College Option combined.
+- At least one course in the Flexible Common Core and/or College Option must fulfill the Plurality and Diversity requirement.
+- At least one course in the Flexible Common Core and/or College Option must fulfill the Contemporary World requirement.

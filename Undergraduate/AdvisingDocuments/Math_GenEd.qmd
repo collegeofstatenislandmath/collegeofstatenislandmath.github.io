@@ -1,0 +1,48 @@
+---
+title: General Education Courses Recommended for Math Majors
+date: 2024-08-18
+css: larger-captions.css
+---
+
+::: {.callout-note}
+This is a summary. Please see the [MTH-BS program in the College of Staten Island Catalog](https://csi-undergraduate.catalog.cuny.edu/programs/MTH-BS) for full details. Also consult [Degree Works](https://degreeworks.cuny.edu) for individualized programs for students.
+:::
+
+## Common Core (30 credits)
+
+See the [CSI Common Core Requirements and Courses](https://csi-undergraduate.catalog.cuny.edu/pages/XfALMccUnaYjLlQsREnx) for a set of approved courses.
+
+| Credits | Requirement | Courses for Math Majors |
+| --- | --- | --- |
+| 6 | English Composition | ENG 111 or ENG 111P (3 credits); ENG 151 (3 credits) |
+| 3 (4 for STEM majors) | Mathematics and Quantitative Reasoning | MTH 231 is recommended. Other courses that meet this requirement: MTH 123, 125, 130, 230, 232, 233, 214. |
+| 3 | Life and Physical Science | The first science course of the one-year science sequence: AST 120, BIO 170, CHM 141, GEO 115, GEO 102, or PHY 120 (if placed in MTH 229/231). PHY 120 is recommended. |
+: Required Common Core (12 credits)
+
+| Credits | Requirement | Recommended Course for Math Education Majors |
+| --- | --- | --- |
+| 3 | World Culture and Global Issues (Bucket 1) | A 112-level language course, if needed; otherwise, any course with the FWG requirement designation. |
+| 3 | U.S. Experience in Diversity (Bucket 2) | Any course with the FUS requirement designation. |
+| 3 | Creative Expression (Bucket 3) | Any course with the FCE requirement designation. |
+| 3 | Individual and Society (Bucket 4) | Any course with the FIS requirement designation. |
+| 3 | Scientific World (Bucket 5) | The second science course of the one-year sequence: AST 160, BIO 180, CHM 142, GEO 115, ESC 110, or PHY 160. PHY 160 is recommended. |
+| 3 | Any Additional Flexible Core Course (Bucket 6) | Any approved Flexible Core course. |
+: Flexible Common Core (18 credits), complete six courses from six buckets.
+
+## College Option (12 credits)
+
+| Credits | Requirement | Recommended Math Courses for Math Majors |
+| --- | --- | --- |
+| 4 | Social and Scientific Analysis | Any approved course at the 200 level, preferably satisfying the Plurality and Diversity and/or Contemporary World requirement. |
+| 3-4 | TALA | Any approved course at the 200 level from the approved list, preferably satisfying the Plurality and Diversity and/or Contemporary World requirement. |
+| 1 credit / 2 hours | Science lab to accompany Life and Physical Sciences requirement | BIO 171, CHM 121, GEO 103, GEO 116, PHY 121, or MTH 229. PHY 121 is recommended. |
+| 1 credit / 2 hours | Science lab to accompany Scientific World requirement | BIO 181, CHM 127, GEO 116, ESC 111, or PHY 161. PHY 161 is recommended. |
+| 3-4 | Additional STEM course | Courses meeting this requirement include CSC 126, CSC 270, MTH 111, MTH 125, and MTH 229. |
+
+See the [CSI College Option Requirements and Courses](https://csi-archived-undergraduate-2025-2026.catalog.prod.coursedog.com/degree-requirements/general-education/csi-college-option-requirements-and-courses) for a list of approved courses.
+
+## Additional Requirements
+
+- At least six credits must be taken at the 200 level in Flexible Common Core and/or College Option combined.
+- At least one course in Flexible Common Core and/or College Option must fulfill the Plurality and Diversity requirement.
+- At least one course in Flexible Common Core and/or College Option must fulfill the Contemporary World requirement.
