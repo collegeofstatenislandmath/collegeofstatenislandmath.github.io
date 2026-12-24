@@ -1,5 +1,17 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/news/math-exposition-2026.html",
+      "/news/banisher-demo-2026.html",
+      "/news/higher-math-session-2026.html",
+      "/news/halloween2026.html",
+      "/news/gunntalk.html",
+      "/news/counted-out.html",
+      "/news/pi-day-2026.html"
+    ]
+  },
+  {
     "listing": "/People/staff/index.html",
     "items": [
       "/People/staff/Coniglio-Annette.html",
@@ -22,18 +34,6 @@
     ]
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/news/math-exposition-2026.html",
-      "/news/banisher-demo-2026.html",
-      "/news/higher-math-session-2026.html",
-      "/news/halloween2026.html",
-      "/news/gunntalk.html",
-      "/news/counted-out.html",
-      "/news/pi-day-2026.html"
-    ]
-  },
-  {
     "listing": "/People/faculty/index.html",
     "items": [
       "/People/faculty/Balogh-Andras.html",
@@ -46,8 +46,8 @@
       "/People/faculty/Johnson-Tobias.html",
       "/People/faculty/Kofman-Ilya.html",
       "/People/faculty/Lancellotti-Carlo.html",
-      "/People/faculty/Li-Wenjuan.html",
       "/People/faculty/Li-Freda.html",
+      "/People/faculty/Li-Wenjuan.html",
       "/People/faculty/Lucia-Marcello.html",
       "/People/faculty/Maher-Joseph.html",
       "/People/faculty/Misra-Prabudh.html",
