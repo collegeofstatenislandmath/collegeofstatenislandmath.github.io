@@ -10,7 +10,7 @@ The Department of Mathematics has around 70 declared majors at any given time an
 
 - [Advising Links/Contacts](advising-resources.qmd)
 - [Advising Documents/Program requirements and sample schedules](AdvisingDocuments/)
-- [Curriculum description](./course_list.html)
+- [Curriculum description](Courses/)
 - [Program and Course Description](Major/)
 - [Tutoring in Mathematics at CSI](Tutoring)
 - [Selected Course Materials](/Resources/)

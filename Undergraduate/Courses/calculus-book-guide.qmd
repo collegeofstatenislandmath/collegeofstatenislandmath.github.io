@@ -2,19 +2,19 @@
 title: Calculus Textbook Recommendations
 ---
 
-Students taking only one semester of Calculus are suggested to buy the 1- term access to Achieve.
+## Students planning on taking only one semester of Calculus
 
-- Access to the online book expires after Achieve subscription expires. If students want to have a hard copy of the book, students can choose the "Loose- leaf" option above.
+Students taking only one semester of Calculus are suggested to buy the 1-term access to Achieve. However, check with your instructor first about what materials they expect you to have.
 
-::: {.callout-note}
-## Students planning on taking more than one semester of Calculus:
-
-Recommended to buy the 4-term access to Achieve, irrespective of whether students will enroll in Achieve sections or Webwork sections in subsequent semesters.
-
-* If enrolled in an Achieve section, they can use their online book if they enroll in a Calculus Webwork section in subsequent semesters.
-
-* If they have bought a 1-term access to Achieve, they will be able to upgrade their Achieve subscriptions to a 4-term access by paying the difference. 
-Please contact [Alex Markle](alex.markle@macmillan.com) directly.
-
-* If enrolled in a Webwork section, they may be required to buy Achieve if they enroll in a Calculus Achieve section in subsequent semesters.
+::: {.callout-tip}
+Access to the online book expires after Achieve subscription expires. If students want to have a hard copy of the book, students can choose the "loose-leaf" option above.
 :::
+
+## Students planning on taking more than one semester of Calculus
+
+We recommend buying the 4-term access to Achieve, irrespective of whether students will enroll in Achieve sections or WeBWorK sections in subsequent semesters.
+
+* If enrolled in an Achieve section, they can use their online book if they enroll in a Calculus WeBWorK section in subsequent semesters.
+* If they have bought a 1-term access to Achieve, they will be able to upgrade their Achieve subscriptions to a 4-term access by paying the difference. 
+Please contact [Alex Markle](mailto:alex.markle@macmillan.com) directly.
+* If enrolled in a WeBWorK section, they may be required to buy Achieve if they enroll in a Calculus Achieve section in subsequent semesters.
